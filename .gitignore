@@ -1,5 +1,7 @@
-/target
+target
 clif
 .vscode
 .idea
 /tmp
+out
+other_lib
